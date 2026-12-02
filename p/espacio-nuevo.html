@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/css/admin.css">
+    <title>Nuevo Espacio - Parqueadero IUSH</title>
+</head>
+
+<body>
+<div class="pantalla">
+    <header class="encabezado">
+        <img src="src/img/logoIUSH.jpeg" alt="Logo IUSH">
+        <a href="index.html" class="btn-chico text-decoration-off">Cerrar Sesión</a>
+    </header>
+    <div class="text-center">
+        <h1>Nuevo Espacio</h1>
+        <p class="subtitulo">Cada espacio pertenece a una zona y admite un solo tipo de vehículo.</p>
+    </div>
+    <form class="formulario">
+        <input class="campo" type="text" name="codigo" placeholder="Código (ej. A-04)">
+        <select name="zona"><option>Zona</option><option>Zona Carro</option><option>Zona Moto</option><option>Zona Bicicleta</option></select>
+        <select name="tipoVehiculo"><option>Tipo de vehículo</option><option>Carro</option><option>Motocicleta</option><option>Bicicleta</option></select>
+        <select name="estado"><option>Estado: Disponible</option><option>Estado: Ocupado</option><option>Estado: Reservado</option></select>
+        <button class="btn" type="submit">Guardar Espacio</button>
+    </form>
+    <a href="espacios.html" class="btn btn-claro text-decoration-off">Cancelar</a>
+
+</div>
+</body>
+
+</html>

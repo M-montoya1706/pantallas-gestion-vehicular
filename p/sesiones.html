@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/css/admin.css">
+    <title>Sesiones de Parqueo - Parqueadero IUSH</title>
+</head>
+
+<body>
+<div class="pantalla">
+    <header class="encabezado">
+        <img src="src/img/logoIUSH.jpeg" alt="Logo IUSH">
+        <a href="index.html" class="btn-chico text-decoration-off">Cerrar Sesión</a>
+    </header>
+    <div class="text-center">
+        <h1>Sesiones de Parqueo</h1>
+        <p class="subtitulo">Entradas y salidas de vehículos. El espacio cambia de estado automáticamente.</p>
+    </div>
+    <div class="resumen">
+        <div>1<small>ACTIVA</small></div>
+        <div>2<small>FINALIZADA</small></div>
+        <div>1<small>ANULADA</small></div>
+    </div>
+    <div class="filtros"><select name=""><option>Todas las sesiones</option><option>Activas</option><option>Finalizadas</option><option>Anuladas</option></select></div>
+    <div class="tarjeta columna">
+        <div class="fila"><span><b style="display:inline">#4</b> <span class="codigo">ABC123</span> <span class="codigo fuerte">A-02</span></span><span class="estado morado">ACTIVA</span></div>
+        <div class="fila"><div class="info"><small>Entrada: 18 nov, 08:05<br>Salida: —</small></div><div class="acciones"><a href="#">Salida</a><a href="#" class="peligro">Anular</a></div><span class="precio">$0</span></div>
+    </div>
+    <div class="tarjeta columna">
+        <div class="fila"><span><b style="display:inline">#3</b> <span class="codigo">XYZ98A</span> <span class="codigo fuerte">A-03</span></span><span class="estado contorno">FINALIZADA</span></div>
+        <div class="fila"><div class="info"><small>Entrada: 17 nov, 14:20<br>Salida: 17 nov, 17:45</small></div><span class="precio">$3.000</span></div>
+    </div>
+    <div class="tarjeta columna">
+        <div class="fila"><span><b style="display:inline">#2</b> <span class="codigo">DEF456</span> <span class="codigo fuerte">B-01</span></span><span class="estado contorno">FINALIZADA</span></div>
+        <div class="fila"><div class="info"><small>Entrada: 17 nov, 09:10<br>Salida: 17 nov, 11:30</small></div><span class="precio">$2.000</span></div>
+    </div>
+    <div class="tarjeta columna">
+        <div class="fila"><span><b style="display:inline">#1</b> <span class="codigo">GHI789</span> <span class="codigo fuerte">B-02</span></span><span class="estado contorno">ANULADA</span></div>
+        <div class="fila"><div class="info"><small>Entrada: 16 nov, 10:00<br>Salida: —</small></div><span class="precio">$0</span></div>
+    </div>
+    <a href="sesion-registrar.html" class="btn text-decoration-off">Registrar Entrada</a>
+    <a href="menu.html" class="btn btn-claro text-decoration-off">Volver al Menú Principal</a>
+
+</div>
+</body>
+
+</html>

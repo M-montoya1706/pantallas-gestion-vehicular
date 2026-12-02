@@ -1,0 +1,58 @@
+/* Estilos de las pantallas de gestión vehicular (mismo estilo del login) */
+body{ font-family: Arial, sans-serif; margin:0; background:#f3f0f8; }
+.pantalla{ max-width:400px; margin:0 auto; padding:16px 20px 30px; background:white; min-height:100vh; box-sizing:border-box; }
+
+.alinearContenidoVertical{ display:flex; flex-direction:column; gap:10px; text-align:center; align-items:center; }
+.text-center{ text-align:center; }
+.text-decoration-off{ text-decoration:none; }
+
+.encabezado{ display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; }
+.encabezado img{ width:70px; }
+.btn-chico{ background:#5d1ea0; color:white; font-size:11px; font-weight:bold; padding:7px 10px; border-radius:6px; }
+
+h1{ font-family: Georgia, serif; font-size:24px; margin:10px 0 4px; font-weight:normal; }
+.subtitulo{ font-family: Georgia, serif; font-size:12px; color:#555; margin:0 0 14px; }
+
+.btn{ display:block; box-sizing:border-box; background:#5d1ea0; color:white; text-align:center; font-size:13px; font-weight:bold; border-radius:10px; width:100%; padding:12px; margin-top:10px; }
+.btn-claro{ background:#e9ddfb; color:#5d1ea0; }
+button.btn{ border:none; cursor:pointer; height:auto; }
+
+.avatar{ width:110px; height:110px; border-radius:50%; background:#e9ddfb; color:#5d1ea0; font-family:Georgia,serif; font-size:64px; display:flex; align-items:center; justify-content:center; margin:6px auto; }
+.dato{ background:#e9ddfb; color:#4b2a7a; border-radius:8px; padding:10px; font-family:Georgia,serif; font-size:13px; margin-bottom:8px; }
+.separador-linea{ border:none; border-top:1px solid #e5e5e5; margin:16px 0; }
+
+.resumen{ display:flex; gap:8px; margin-bottom:12px; }
+.resumen div{ flex:1; background:#e9ddfb; border-radius:10px; padding:8px 4px; text-align:center; font-family:Georgia,serif; font-size:24px; }
+.resumen small{ display:block; font-family:Arial,sans-serif; font-size:9px; color:#444; }
+
+.filtros{ display:flex; gap:8px; margin-bottom:12px; }
+select, .campo{ box-sizing:border-box; width:100%; height:38px; border:1px solid #ddd; border-radius:8px; padding:0 10px; font-size:12px; background:white; color:#555; }
+.formulario{ display:flex; flex-direction:column; gap:12px; margin-top:10px; }
+
+.tarjeta{ border:1px solid #e3d8f3; border-radius:10px; padding:10px; margin-bottom:10px; background:#fcf8ff; display:flex; justify-content:space-between; align-items:center; gap:8px; }
+.tarjeta.columna{ flex-direction:column; align-items:stretch; }
+.tarjeta .info{ flex:1; font-size:12px; text-align:left; }
+.tarjeta .info b{ display:block; font-size:13px; }
+.tarjeta .info small{ color:#666; font-size:11px; }
+.fila{ display:flex; justify-content:space-between; align-items:center; gap:8px; }
+.acciones{ font-size:10px; text-align:right; }
+.acciones a{ display:block; color:#5d1ea0; }
+.acciones a.peligro{ color:#c0262d; }
+
+.codigo{ background:#e9ddfb; color:#4b2a7a; border-radius:6px; padding:8px; font-size:12px; font-weight:bold; min-width:40px; text-align:center; }
+.codigo.fuerte{ background:#5d1ea0; color:white; }
+.libres{ display:inline-block; border:1px solid #bbb; border-radius:6px; font-size:10px; padding:2px 6px; margin-top:6px; }
+
+.estado{ font-size:9px; font-weight:bold; padding:3px 7px; border-radius:6px; display:inline-block; }
+.verde{ background:#cdf2d3; color:#1b7a2f; }
+.rojo{ background:#fbd2d2; color:#b3261e; }
+.amarillo{ background:#fde8b0; color:#8a5a00; }
+.gris{ background:#e4e4e4; color:#555; }
+.morado{ background:#5d1ea0; color:white; }
+.contorno{ border:1px solid #5d1ea0; color:#5d1ea0; }
+.precio{ font-family:Georgia,serif; font-size:20px; }
+
+.exito-check{ font-size:90px; color:#1f9d3a; margin:10px 0; }
+.exito-caja{ background:#e9ddfb; border-radius:30px; padding:30px 20px; font-family:Georgia,serif; }
+.exito-caja h2{ font-size:18px; margin:0 0 10px; font-weight:normal; }
+.exito-caja p{ font-size:12px; margin:0; }

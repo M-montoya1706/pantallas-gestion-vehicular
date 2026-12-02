@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/css/admin.css">
+    <title>Vehículos Inscritos - Parqueadero IUSH</title>
+</head>
+
+<body>
+<div class="pantalla">
+    <header class="encabezado">
+        <img src="src/img/logoIUSH.jpeg" alt="Logo IUSH">
+        <a href="index.html" class="btn-chico text-decoration-off">Cerrar Sesión</a>
+    </header>
+    <div class="text-center">
+        <h1>Vehículos Inscritos</h1>
+        <p class="subtitulo">Registro de vehículos que pueden usar el parqueadero.</p>
+    </div>
+    <input class="campo" type="search" name="buscar" placeholder="Buscar por placa (ej. ABC123)">
+    <div class="filtros" style="margin-top:8px"><select name=""><option>Todos los tipos</option><option>Carro</option><option>Motocicleta</option><option>Bicicleta</option></select><select name=""><option>Todos los estados</option><option>Activo</option><option>Inactivo</option><option>Reportado</option></select></div>
+    <div class="tarjeta">
+        <span class="codigo">ABC123</span>
+        <div class="info"><b>Mazda 3</b><small>Carro · Rojo · 2020</small></div>
+        <div class="acciones"><span class="estado verde">ACTIVO</span><a href="vehiculo-nuevo.html">Editar</a><a href="#" class="peligro">Eliminar</a></div>
+    </div>
+    <div class="tarjeta">
+        <span class="codigo">XYZ98A</span>
+        <div class="info"><b>Yamaha FZ</b><small>Motocicleta · Negro · 2022</small></div>
+        <div class="acciones"><span class="estado verde">ACTIVO</span><a href="vehiculo-nuevo.html">Editar</a><a href="#" class="peligro">Eliminar</a></div>
+    </div>
+    <div class="tarjeta">
+        <span class="codigo">DEF456</span>
+        <div class="info"><b>Renault Logan</b><small>Carro · Gris · 2018</small></div>
+        <div class="acciones"><span class="estado gris">INACTIVO</span><a href="vehiculo-nuevo.html">Editar</a><a href="#" class="peligro">Eliminar</a></div>
+    </div>
+    <div class="tarjeta">
+        <span class="codigo">GHI789</span>
+        <div class="info"><b>Chevrolet Spark</b><small>Carro · Blanco · 2016</small></div>
+        <div class="acciones"><span class="estado rojo">REPORTADO</span><a href="vehiculo-nuevo.html">Editar</a><a href="#" class="peligro">Eliminar</a></div>
+    </div>
+    <a href="vehiculo-nuevo.html" class="btn text-decoration-off">Nuevo Vehículo</a>
+    <a href="menu.html" class="btn btn-claro text-decoration-off">Volver al Menú Principal</a>
+
+</div>
+</body>
+
+</html>

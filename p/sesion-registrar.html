@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/css/admin.css">
+    <title>Registrar Entrada - Parqueadero IUSH</title>
+</head>
+
+<body>
+<div class="pantalla">
+    <header class="encabezado">
+        <img src="src/img/logoIUSH.jpeg" alt="Logo IUSH">
+        <a href="index.html" class="btn-chico text-decoration-off">Cerrar Sesión</a>
+    </header>
+    <div class="text-center">
+        <h1>Registrar Entrada</h1>
+        <p class="subtitulo">El espacio pasa a Ocupado; al registrar la salida vuelve a Disponible.</p>
+    </div>
+    <form class="formulario" action="sesion-exito.html">
+        <select name="vehiculo"><option>Vehículo: ABC123 · Mazda 3</option><option>XYZ98A · Yamaha FZ</option><option>DEF456 · Renault Logan</option></select>
+        <input class="campo" type="number" name="usuarioId" placeholder="Usuario (ID)">
+        <select name="espacio"><option>Espacio disponible: A-01 · Zona Carro</option><option>A-03 · Zona Moto</option><option>B-02 · Zona Bicicleta</option></select>
+        <input class="campo" type="number" name="tarifaId" placeholder="Tarifa (ID)">
+        <select name="tarjeta"><option>Tarjeta: Sin tarjeta</option></select>
+        <input class="campo" type="text" name="observaciones" placeholder="Observaciones (opcional)">
+        <button class="btn" type="submit">Registrar Entrada</button>
+    </form>
+    <a href="sesiones.html" class="btn btn-claro text-decoration-off">Cancelar</a>
+
+</div>
+</body>
+
+</html>

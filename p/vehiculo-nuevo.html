@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/css/admin.css">
+    <title>Nuevo Vehículo - Parqueadero IUSH</title>
+</head>
+
+<body>
+<div class="pantalla">
+    <header class="encabezado">
+        <img src="src/img/logoIUSH.jpeg" alt="Logo IUSH">
+        <a href="index.html" class="btn-chico text-decoration-off">Cerrar Sesión</a>
+    </header>
+    <div class="text-center">
+        <h1>Nuevo Vehículo</h1>
+        <p class="subtitulo">La placa se guarda en mayúsculas y no se puede repetir.</p>
+    </div>
+    <form class="formulario">
+        <input class="campo" type="text" name="placa" placeholder="Placa (ej. ABC123)">
+        <select name="tipo"><option>Tipo: Carro</option><option>Tipo: Motocicleta</option><option>Tipo: Bicicleta</option></select>
+        <input class="campo" type="text" name="marca" placeholder="Marca">
+        <input class="campo" type="text" name="modelo" placeholder="Modelo">
+        <input class="campo" type="text" name="color" placeholder="Color">
+        <input class="campo" type="number" name="anio" placeholder="Año (ej. 2024)">
+        <select name="estado"><option>Estado: Activo</option><option>Estado: Inactivo</option><option>Estado: Reportado</option></select>
+        <button class="btn" type="submit">Guardar Vehículo</button>
+    </form>
+    <a href="vehiculos.html" class="btn btn-claro text-decoration-off">Cancelar</a>
+
+</div>
+</body>
+
+</html>
