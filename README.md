@@ -1,4 +1,4 @@
-# Trabajo de Gestión vehiculas
+# Trabajo de Gestión vehicular
 
 ## Integrantes:
 
