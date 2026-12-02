@@ -1,4 +1,4 @@
-/* Estilos de las pantallas de gestión vehicular (mismo estilo del login) */
+
 body{ font-family: Arial, sans-serif; margin:0; background:#f3f0f8; }
 .pantalla{ max-width:400px; margin:0 auto; padding:16px 20px 30px; background:white; min-height:100vh; box-sizing:border-box; }
 
